@@ -1,0 +1,111 @@
+body {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  margin: 0;
+}
+
+.app-container {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #e0e0e0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+}
+
+.title-bar {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.display {
+  height: 60px;
+  background-color: white;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+  margin: 15px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  cursor: pointer; /* Для возможности клика на Access Granted */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.keyboard {
+  display: grid;
+  gap: 5px;
+  padding: 15px;
+  background-color: #d0d0d0;
+}
+
+.keyboard .key {
+  padding: 15px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.keyboard .key:hover {
+  background-color: #e0e0e0;
+}
+
+.pin-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.pin-keys .key.backspace,
+.pin-keys .key.enter {
+  grid-column: span 1; /* Каждая из этих кнопок занимает одну колонку */
+}
+
+/* Сетка для калькулятора */
+.calculator-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.calculator-keys .key.equals,
+.calculator-keys .key.clear,
+.calculator-keys .key.backspace {
+  grid-column: span 1; /* По умолчанию все кнопки занимают одну колонку */
+}
+
+/* Если нужен больший размер для некоторых кнопок */
+.calculator-keys .key.zero {
+  grid-column: span 2;
+}
+
+.switch-button {
+  margin: 10px;
+  padding: 10px 15px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.switch-button:hover {
+  background-color: #0056b3;
+}
